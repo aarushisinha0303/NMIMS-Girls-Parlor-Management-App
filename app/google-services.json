@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "593720757134",
+    "project_id": "nmimsparlorapp",
+    "storage_bucket": "nmimsparlorapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593720757134:android:ce4bcba797a77ea3db72df",
+        "android_client_info": {
+          "package_name": "com.nmp.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeznh5l6sZ0Mlj4wEt8uoLuWMjhKd-d0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

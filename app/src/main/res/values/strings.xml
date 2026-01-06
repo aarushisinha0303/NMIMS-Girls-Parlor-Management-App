@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">NMP</string>
+    <string name="login_spannable">Already have an account? <u><font color='#6200EE'>Log in</font></u></string>
+    <string name="signup_spannable">Don’t have an account? <u><font color='#6200EE'>Sign up here</font></u></string>
+    <string-array name="roles_array">
+        <item>Student</item>
+        <item>Admin</item>
+    </string-array>
+
+
+</resources>

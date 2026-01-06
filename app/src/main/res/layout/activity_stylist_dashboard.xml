@@ -1,0 +1,70 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/b4_image">
+
+    <!-- Notification (top-right bell icon) -->
+
+    <!-- Manage Services button -->
+
+    <!-- View Records button -->
+
+    <!-- Manage Appointments button -->
+
+    <Button
+        android:id="@+id/btnNotification"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:contentDescription="notification menu button"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="9dp"
+        android:background="@android:color/transparent" />
+
+    <Button
+        android:id="@+id/btnManageServices"
+        android:layout_width="158dp"
+        android:layout_height="127dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="350dp"
+        android:contentDescription="manage services"
+        android:background="@android:color/transparent" />
+
+    <Button
+        android:id="@+id/btnViewRecords"
+        android:layout_width="164dp"
+        android:layout_height="127dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="350dp"
+        android:layout_marginEnd="28dp"
+        android:contentDescription="view records"
+        android:background="@android:color/transparent" />
+
+    <Button
+        android:id="@+id/btnManageAppointments"
+        android:layout_width="262dp"
+        android:layout_height="120dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="540dp"
+        android:contentDescription="manage services"
+        android:background="@android:color/transparent" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="260dp"
+        android:layout_height="62dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="76dp"
+        android:layout_marginTop="62dp"
+        android:layout_marginEnd="39dp"
+        android:layout_marginBottom="579dp"
+        android:text="Welcome Stylist!"
+        android:textSize="30dp"
+        android:textStyle="bold" />
+
+
+</RelativeLayout>
